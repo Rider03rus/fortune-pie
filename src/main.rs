@@ -57,7 +57,7 @@ mod tests {
             json!({
                 "id": "9cf3f087-e57e-4fc7-ade4-6c65de94a73b",
                 "prediction": "Скоро найдётся ответ.",
-                "created_at": "2026-01-02T03:04:06Z",
+                "created_at": "2026-01-02T03:04:05Z",
             })
         );
     }
