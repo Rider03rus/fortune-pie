@@ -1,0 +1,9 @@
+/.devenv/
+/.devenv.flake.nix
+/.direnv/
+/target/
+/.env
+/.env.local
+/devenv.local.nix
+/devenv.local.yaml
+/backups/
